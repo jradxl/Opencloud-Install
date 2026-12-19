@@ -8,8 +8,8 @@ A basic script to install Opencloud Native onto a Ubuntu/Debian Server.
 
 References, with thanks
 
-https://github.com/rabol/opencloud-install
-https://pieterbakker.com/opencloud-bare-metal-debian-13-incus/
-https://dietpi.com/forum/t/opencloud-in-a-bare-metal-installation-in-combination-with-radicale/24776
+https://github.com/rabol/opencloud-install/  
+https://pieterbakker.com/opencloud-bare-metal-debian-13-incus/  
+https://dietpi.com/forum/t/opencloud-in-a-bare-metal-installation-in-combination-with-radicale/24776/  
 
 Dec 2026
